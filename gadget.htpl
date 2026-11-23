@@ -10,4 +10,8 @@
   <func name="welcome" params="name: string, place: string" returns="string">
     <return value="'Welcome to ' + place + ', ' + name + '!'" />
   </func>
+
+  <func name="cheer" params="name: string" returns="string">
+    <return value="'Cheer up, ' + name + '!'" />
+  </func>
 </htpl>
