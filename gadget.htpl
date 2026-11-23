@@ -1,0 +1,13 @@
+<htpl>
+  <func name="hello" params="name: string" returns="string">
+    <return value="'Hello, ' + name + '!'" />
+  </func>
+
+  <func name="goodbye" params="name: string" returns="string">
+    <return value="'Goodbye, ' + name + '!'" />
+  </func>
+
+  <func name="welcome" params="name: string, place: string" returns="string">
+    <return value="'Welcome to ' + place + ', ' + name + '!'" />
+  </func>
+</htpl>

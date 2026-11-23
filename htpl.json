@@ -1,0 +1,6 @@
+{
+  "description": "Friendly greetings for HTPL programs.",
+  "main": "gadget.htpl",
+  "name": "greet",
+  "version": "0.1.0"
+}
