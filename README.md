@@ -2,13 +2,13 @@
 
 Friendly greetings for HTPL programs.
 
-Official HTPL gadget. Version 0.1.0.
+Official HTPL gadget. Version 0.1.1.
 
 ## Install
 
 ```sh
 htpl pm install greet
-htpl pm install greet@0.1.0
+htpl pm install greet@0.1.1
 ```
 
 ## Usage
@@ -19,10 +19,10 @@ htpl pm install greet@0.1.0
 
 ## API
 
-- `hello(name: string) -> string` — Returns 'Hello, {name}!'
-- `goodbye(name: string) -> string` — Returns 'Goodbye, {name}!'
-- `welcome(name: string, place: string) -> string` — Returns 'Welcome to {place}, {name}!'
+- `hello(name: string) -> string` - Returns 'Hello, {name}!'
+- `goodbye(name: string) -> string` - Returns 'Goodbye, {name}!'
+- `welcome(name: string, place: string) -> string` - Returns 'Welcome to {place}, {name}!'
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).
